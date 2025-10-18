@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICT Events Documentation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Poppins:wght@400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(to bottom right, #f8d7da, #f5c2c7);
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      text-align: center;
+      padding: 25px 0;
+      background-color: #f5a6a6;
+      color: #5a1f1f;
+    }
+    header h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.5rem;
+      margin: 0;
+    }
+    .event {
+      background-color: #f8d7da;
+      margin: 25px auto;
+      max-width: 1000px;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .event h2 {
+      font-family: 'Montserrat', sans-serif;
+      color: #a71d2a;
+      margin-top: 0;
+    }
+    .media-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+      justify-content: center;
+    }
+    .media-container img,
+    .media-container video {
+      flex: 1 1 calc(33% - 10px);
+      max-width: 100%;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .reflection {
+      margin-top: 15px;
+      background-color: #f5b5b5;
+      padding: 15px;
+      border-radius: 10px;
+    }
+    .reflection h3 {
+      font-family: 'Montserrat', sans-serif;
+      margin-top: 0;
+      color: #7a1a1a;
+    }
+    .reflection p {
+      margin: 8px 0;
+      text-align: justify;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ICT Events Documentation</h1>
+  </header>
+
+  <div class="event">
+    <h2>1. Buwan ng Wika</h2>
+    <div class="media-container">
+      <img src="BNW 1.jpg" alt="Buwan ng Wika 1">
+      <img src="BNW 2.jpg" alt="Buwan ng Wika 2">
+      <video controls src="BNW.mp4"></video>
+    </div>
+    <div class="reflection">
+      <h3>Reflection</h3>
+      <p>
+        During Buwan ng Wika, I learned how important it is to value our own language and culture. 
+        It made me realize how rich our Filipino heritage is. I can apply what I learned by speaking 
+        Filipino with pride and respecting other people’s dialects. I was happy to participate and 
+        support the performances and activities during the celebration. If I were to explain this to 
+        a classmate, I would say that it’s a meaningful event that helps us remember who we are as Filipinos. 
+        It’s important because it keeps our traditions alive and strengthens our unity as a nation.
+      </p>
+    </div>
+  </div>
+
+  <div class="event">
+    <h2>2. Intramurals</h2>
+    <div class="media-container">
+      <img src="INTRAMS 1.jpg" alt="Intramurals 1">
+      <img src="INTRAMS 2.jpg" alt="Intramurals 2">
+      <video controls src="INTRAMS.mp4"></video>
+    </div>
+    <div class="reflection">
+      <h3>Reflection</h3>
+      <p>
+        During the Intramurals, I learned the true value of teamwork and sportsmanship. 
+        I realized that winning is not everything, it’s about playing fair and supporting one another. 
+        I can apply this lesson in real life by working well with others and being respectful. 
+        I participated by joining and cheering for my classmates, and it was really fun. 
+        If I were to explain this to a classmate, I’d say it’s a sports event that builds stronger friendships. 
+        It’s important because it encourages unity, school spirit, and healthy competition.
+      </p>
+    </div>
+  </div>
+
+  <div class="event">
+    <h2>3. Science Month</h2>
+    <div class="media-container">
+      <img src="SCIENCE MONTH 1.jpg" alt="Science Month 1">
+      <img src="SCIENCE MONTH 2.jpg" alt="Science Month 2">
+    </div>
+    <div class="reflection">
+      <h3>Reflection</h3>
+      <p>
+        Science Month taught me how science can change lives and open our minds to new ideas. 
+        I learned to be more curious and observant of the world around me. 
+        I can apply this knowledge by asking questions and learning more every day. 
+        I joined and watched the exhibits, and I enjoyed discovering new things. 
+        If I explain this to a classmate, I’d say it’s a celebration of innovation and learning. 
+        It’s important because it inspires students to think creatively and value science in our daily lives.
+      </p>
+    </div>
+  </div>
+
+  <div class="event">
+    <h2>4. NUTRICHANT</h2>
+    <div class="media-container">
+      <img src="NUTRICHANT 1.jpg" alt="NUTRICHANT1">
+      <img src="NUTRICHANT 2.jpg" alt="NUTRICHANT2">
+      <video controls src="NUTRICHANT.mp4"></video>
+    </div>
+    <div class="reflection">
+      <h3>Reflection</h3>
+      <p>
+        I learned that carbohydrates are an important source of energy that keep our bodies active and focused.
+        Choosing healthy carbohydrates like whole grains and fruits helps provide lasting energy, while too much sugar can be harmful.
+        This made me realize the importance of eating a balanced diet to stay healthy and energetic.
+      </p>
+    </div>
+  </div>
+
+  <div class="event">
+    <h2>5. Teacher’s Day</h2>
+    <div class="media-container">
+      <img src="Teachers Day 1.jpg" alt="Teacher's Day 1">
+      <img src="Teachers Day 2.jpg" alt="Teacher's Day 2">
+      <video controls src="Teachers Day.mp4"></video>
+    </div>
+    <div class="reflection">
+      <h3>Reflection</h3>
+      <p>
+        Teacher’s Day made me realize how much teachers do for us every day. 
+        I learned to appreciate their hard work and dedication. 
+        I can apply this by respecting and thanking them more often. 
+        I participated in the celebration and helped make the day special for them. 
+        If I explain this to a classmate, I’d say it’s a day to honor and show gratitude to our teachers. 
+        It’s important because it reminds us to value education and those who guide us toward success.
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>
